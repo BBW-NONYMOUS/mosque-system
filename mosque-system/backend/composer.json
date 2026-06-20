@@ -4,7 +4,7 @@
   "description": "Web-Based Mosque Information System with Geo-Tagging backend API.",
   "require": {
     "php": "^8.2",
-    "laravel/framework": "^11.0",
+    "laravel/framework": "^12.61",
     "laravel/sanctum": "^4.0"
   },
   "autoload": {
